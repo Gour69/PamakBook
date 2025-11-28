@@ -1,0 +1,8 @@
+# Φάκελοι & αρχεία που δημιουργούνται από το Eclipse/Java
+/bin/
+.metadata
+*.class
+*.jar
+*.war
+*.log
+.DS_Store
